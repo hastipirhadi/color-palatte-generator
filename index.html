@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>color-palatte-generator</title>
+  </head>
+  <body
+    class="flex justify-center items-center bg-linear-to-r from-bgBackground1 to-bgBackground2 h-screen"
+  >
+    <main>
+      <section class="bg-white p-8 rounded-2xl shadow-main">
+        <div class="flex justify-center items-center">
+          <h1 class="text-textBlack text-4xl mb-6 pb-2 relative font-semibold">
+            Color Palette Generator
+          </h1>
+        </div>
+        <div>
+          <button
+            id="generate-btn"
+            class="bg-linear-to-r from-bgBackground3 to-bgBackground4 flex justify-center items-center gap-2 mb-8 mt-2 px-6 py-3 rounded-3xl hover:cursor-pointer font-medium"
+          >
+            <i class="fas fa-sync-alt text-white"></i>
+            <p class="text-white text-base">Generate Palette</p>
+          </button>
+        </div>
+        <div class="grid grid-cols-5 gap-5 rounded-2xl h-[170px] mt-8">
+          
+          <div class="box relative shadow-box hover:transition -top-2px rounded-2xl active:translate-y-[-4px] active:duration-300" >
+            <div
+            class="color bg-blue-100 w-[120px]   "
+          >
+            <div
+              class="colorInfo flex justify-between items-center bg-white absolute bottom-0 w-full h-9 px-2 py-2"
+            >
+              <span class="colorName text[14px] font-normal">#E1F5FE</span>
+              <i class="far fa-copy copy-btn text-gray"></i>
+            </div>
+          </div>
+          </div>
+          
+
+          <div
+            class="color w-[140px] bg-blue-200 relative shadow-box hover:transition -top-2px rounded-2xl active:translate-y-[-4px] hover:translate-y-[-4px] active:duration-300 overflow-hidden"
+          >
+            <div
+              class="colorInfo flex justify-between items-center bg-white absolute bottom-0 w-full h-9 px-2 py-2"
+            >
+              <span class="colorName text[14px] font-normal">#B3E5FC</span>
+              <i class="far fa-copy copy-btn text-gray"></i>
+            </div>
+          </div>
+          <div
+            class="color w-[140px] bg-blue-300 relative shadow-box hover:transition -top-2px rounded-2xl active:translate-y-[-4px] hover:translate-y-[-4px] active:duration-300 overflow-hidden"
+          >
+            <div
+              class="colorInfo flex justify-between items-center bg-white absolute bottom-0 w-full h-9 px-2 py-2"
+            >
+              <span class="colorName text[14px] font-normal">#B3E5FC</span>
+              <i class="far fa-copy copy-btn text-gray"></i>
+            </div>
+          </div>
+          <div
+            class="color w-[140px] bg-blue-400 relative shadow-box hover:transition -top-2px rounded-2xl active:translate-y-[-4px] hover:translate-y-[-4px] active:duration-300 overflow-hidden"
+          >
+            <div
+              class="colorInfo flex justify-between items-center bg-white absolute bottom-0 w-full h-9 px-2 py-2"
+            >
+              <span class="colorName text[14px] font-normal">#B3E5FC</span>
+              <i class="far fa-copy copy-btn text-gray"></i>
+            </div>
+          </div>
+          <div
+            class="color w-[140px] bg-blue-500 relative shadow-box hover:transition -top-2px rounded-2xl active:translate-y-[-4px] hover:translate-y-[-4px] active:duration-300 overflow-hidden"
+          >
+            <div
+              class="colorInfo flex justify-between items-center bg-white absolute bottom-0 w-full h-9 px-2 py-2"
+            >
+              <span class="colorName text[14px] font-normal">#B3E5FC</span>
+              <i class="far fa-copy copy-btn text-gray"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
