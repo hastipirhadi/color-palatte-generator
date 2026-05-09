@@ -1,23 +1,26 @@
 import "@fortawesome/fontawesome-free/css/all.min.css";
+const btnel = document.getElementById("generate-btn");
+const boxesel = document.querySelectorAll(".box");
 
-// const boxesEl = document.getElementsByClassName("color-random");
-// const colorInfoEl = document.getElementsByClassName("colorInfo");
-const btnGenerateEl = document.getElementById("generate-btn");
-const boxesEl = document.querySelectorAll(".color");
+const generateRandomColor = () => {
+  const charcter = "0123456789ABCDEF";
+  let color = "#";
+  for (let i = 0; i < 6; i++) {
+    color += charcter[Math.floor(Math.random() * 16)];
+  }
+  return color;
+};
+btnel.addEventListener("click", () => {
+  boxesel.forEach((element) => {
+    const colorEl = element.querySelector(".color");
+    const hexEl = element.querySelector(".hex");
 
-// console.log(boxesEl);
-// console.log(btnGenerateEl);
-btnGenerateEl.addEventListener("click",()=>{
-    boxesEl.forEach((element) => {
-       const colorEl = element.querySelector(".color");
-       const hexEl = element.querySelector(".colorInfo");
+    colorEl.style.backgroundColor = generateRandomColor();
+    const copy = (hexEl.querySelector("span").textContent =
+      generateRandomColor());
 
-     console.log(colorEl);
-     console.log(hexEl);
-
-
+    element.addEventListener("click", () => {
+      navigator.clipboard.writeText(copy);
     });
-
-
-})
-
+  });
+});
